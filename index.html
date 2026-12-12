@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>In-browser Code editor</title>
+    <title>Code editor</title>
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,7 +14,7 @@
     <div class="container row">
         <div class="brand">
             <div class="logo"></div>
-            <div class="title">CODE EDITOR - Live in the browser</div>
+            <div class="title">CODEDITOR</div>
         </div>
 
         <div class="menu-items row">
@@ -39,16 +39,27 @@
             <textarea id="textArea" class="text" placeholder="Write tests here..."></textarea>
         </div>
 
-        <div class="muted">
-            Tip: 
-            <span class="kbd">Ctrl</span> + <span class="kbd">S</span> to save 
-            <br />
-            <span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> to run.
-        </div>
+        <h3>Tips:</h3>
+        <ul class="muted tips_list">
+            <li>
+                <span class="kbd">Ctrl</span>
+                +
+                <span class="kbd">S</span>
+                to save
+            </li>
+
+            <li>
+                <span class="kbd">Ctrl</span>
+                +
+                <span class="kbd">Enter</span>
+                to run
+            </li>
+        </ul>
     </aside>
 
+
     <!-- Editor and in-app preview section -->
-    <section id="web-only" class="stack">
+    <section id="web-only">
         <!-- entire editor section -->
         <div id="webEditors" class="stack panel card">
             <!-- functions for running and for previewing our code outside app -->
@@ -63,7 +74,9 @@
             <!-- html, css & js tabs -->
             <div id="webTabs" class="tabs" role="tablist" aria-label="web editors">
                 <button class="tab active" role="tab" aria-selected="true" tabindex="0" data-pane="html">HTML</button>
+
                 <button class="tab" role="tab" aria-selected="false" tabindex="-1" data-pane="css">CSS</button>
+
                 <button class="tab" role="tab" aria-selected="false" tabindex="-1" data-pane="js">JS</button>
             </div>
 
@@ -79,13 +92,12 @@
             <!-- 3 --> <div class="editor-wrap" data-pane="js" hidden>
                 <div id="ed_js" class="editor"></div>
             </div>
-        </div>
 
-
-        <!-- entire in-app preview section -->
-        <div class="stack">
-            <h2>Preview</h2>
-            <iframe id="preview" class="preview" sandbox="allow-scripts allow-same-origin allow-modals allow-popups allow-storage-access-by-user-activation allow-forms"></iframe>
+            <!-- entire in-app preview section -->
+            <div class="stack">
+                <h2>Preview</h2>
+                <iframe id="preview" class="preview" sandbox="allow-scripts allow-same-origin allow-modals allow-popups allow-storage-access-by-user-activation allow-forms"></iframe>
+            </div>
         </div>
     </section>
 
@@ -97,17 +109,18 @@
 
         <div class="row">
             <button id="runTests" class="btn warn">Run with tests</button>
-            <button class="btn secondary">Clear log</button>
+            <button class="btn err">Clear log</button>
         </div>
 
-        <h3>Notes</h3>
-        <ul class="muted">
+        <h3>Notes:</h3>
+        <ul class="muted notes_list">
             <li>Everything is sandboxed inside the browser.</li>
             <li>Your work is saved as JSON and can be restored.</li>
         </ul>
     </aside>
    </main>
 
+   
    <footer class="footer">&copy; 2026 NaijaDeveloper - All rights reserved.</footer>
 
    <script src="script.js"></script>
