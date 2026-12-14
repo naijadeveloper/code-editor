@@ -26,11 +26,17 @@
         </div>
     </div>
    </header>
+
+   <!-- open and close task/folder and output sections on mobile -->
+   <div class="sections_btns row">
+    <button class="task_btn active"></button>
+    <button class="output_btn"></button>
+   </div>
    
    <!-- All the panel sections of our app -->
    <main>
     <!-- Task / Assignment section -->
-    <aside class="stack panel card">
+    <aside class="first_child stack panel card">
         <h2>Task / Assignment</h2>
         <textarea id="assignment" class="text" placeholder="Task description..."></textarea>
 
@@ -57,9 +63,8 @@
         </ul>
     </aside>
 
-
     <!-- Editor and in-app preview section -->
-    <section id="web-only">
+    <section id="web-only" class="second_child">
         <!-- entire editor section -->
         <div id="webEditors" class="stack panel card">
             <!-- functions for running and for previewing our code outside app -->
@@ -100,10 +105,9 @@
             </div>
         </div>
     </section>
-
     
     <!-- The Output section -->
-    <aside class="stack panel card">
+    <aside class="third_child stack panel card">
         <h2>Output</h2>
         <div id="output" class="out" aria-live="polite"></div>
 
@@ -120,7 +124,7 @@
     </aside>
    </main>
 
-   
+   <!-- footer -->
    <footer class="footer">&copy; 2026 NaijaDeveloper - All rights reserved.</footer>
 
    <script src="script.js"></script>
